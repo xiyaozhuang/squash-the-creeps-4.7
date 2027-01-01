@@ -15,7 +15,7 @@ repos:
       - id: codespell
 
   - repo: https://github.com/Scony/godot-gdscript-toolkit
-    rev: 4.5.0
+    rev: 4.8.0
 
     hooks:
       - id: gdlint
